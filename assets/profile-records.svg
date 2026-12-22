@@ -20,7 +20,7 @@
     <text x="38" y="214" fill="#FDFEF5" font-size="13">repositories</text>
     <rect x="160" y="204" width="720" height="12" rx="6" fill="#17191D"/>
     <rect x="160" y="204" width="720" height="12" rx="6" fill="#D4BCC8"/>
-    <text x="900" y="215" fill="#D4BCC8" font-size="12">17</text>
+    <text x="900" y="215" fill="#D4BCC8" font-size="12">22</text>
     <text x="38" y="244" fill="#FDFEF5" font-size="13">stars received</text>
     <rect x="160" y="234" width="720" height="12" rx="6" fill="#17191D"/>
     <rect x="160" y="234" width="424" height="12" rx="6" fill="#D4BCC8"/>
