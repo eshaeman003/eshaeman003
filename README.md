@@ -72,7 +72,7 @@
 ## the data, but make it soft
 
 <div align="center">
-  <img src="./assets/profile-records.svg" width="100%" alt="GitHub profile records: 17 public repositories, 10 stars received, 1 follower, and 0 following"/>
+  <img src="./assets/profile-records.svg" width="100%" alt="GitHub profile records: 17 public repositories, 10 stars received, 3 followers, and 7 following"/>
 </div>
 
 <p align="center"><sub>GitHub's native contribution graph still lives on the profile overview; this README's chart is hosted inside the repository so it renders reliably.</sub></p>
