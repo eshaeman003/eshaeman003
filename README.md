@@ -77,7 +77,7 @@
 
 <p align="center"><sub>GitHub's native contribution graph still lives on the profile overview; this README's chart is hosted inside the repository so it renders reliably.</sub></p>
 
-<p align="center"><a href="https://esha-eman-portfolio-six.vercel.app/"><img src="./assets/contact-portfolio.svg" width="25%" alt="My portfolio"/></a><a href="https://www.linkedin.com/in/esha-eman-2133b535a/"><img src="./assets/contact-linkedin.svg" width="25%" alt="LinkedIn"/></a><a href="mailto:eshaeman003@gmail.com"><img src="./assets/contact-email.svg" width="25%" alt="Email Esha"/></a><a href="https://www.figma.com/@eshe284"><img src="./assets/contact-figma.svg" width="25%" alt="Figma"/></a></p>
+<p align="center"><a href="https://esha-eman-portfolio-six.vercel.app/"><img src="./assets/contact-portfolio.svg" width="34%" alt="My portfolio"/></a><a href="https://www.linkedin.com/in/esha-eman-2133b535a/"><img src="./assets/contact-linkedin.svg" width="16%" alt="LinkedIn"/></a><a href="mailto:eshaeman003@gmail.com"><img src="./assets/contact-email.svg" width="16%" alt="Email Esha"/></a><a href="https://www.figma.com/@eshe284"><img src="./assets/contact-figma.svg" width="34%" alt="Figma"/></a></p>
 
 <br/>
 
